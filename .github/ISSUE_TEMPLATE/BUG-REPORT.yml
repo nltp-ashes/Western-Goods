@@ -1,9 +1,8 @@
 name: 'Bug report'
 description: 'File a bug report.'
-title: '[BUG]: '
+type: Bug
 labels:
   - triage
-  - bug
 assignees:
   - nltp-ashes
 body:

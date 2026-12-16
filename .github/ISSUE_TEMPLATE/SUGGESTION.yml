@@ -1,11 +1,10 @@
 name: 'Change suggestion'
 description: 'File a change suggestion.'
-title: '[CHANGE]: '
+type: Task
 assignees:
   - nltp-ashes
 labels:
   - triage
-  - suggestion
 body:
   - type: textarea
     attributes:

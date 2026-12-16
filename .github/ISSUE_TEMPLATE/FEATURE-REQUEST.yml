@@ -1,11 +1,10 @@
 name: 'Feature request'
 description: 'File a feature request.'
-title: '[FEATURE]: '
+type: Feature
 assignees:
   - nltp-ashes
 labels:
   - triage
-  - enhancement
 body:
   - type: textarea
     attributes:
